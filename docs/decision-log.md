@@ -11,3 +11,7 @@ Use three focused roles: `pm-agent` creates and maintains GitHub Issues, `dev-ag
 ## 2026-07-14 — Credentials stay outside the repository
 
 SMTP, search, email-finder, and AI credentials must be supplied through environment variables or a secret store. They must not be written to browser storage, committed files, issue bodies, logs, or screenshots.
+
+## 2026-07-14 — Review work through pull requests
+
+Each issue is implemented on its own branch and reviewed through an open pull request before merge. E2E verification happens on the implementation branch, and issue closure follows merge plus test-agent confirmation.

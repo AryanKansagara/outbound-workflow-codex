@@ -7,6 +7,8 @@
 3. `test-agent` runs the relevant Playwright scenarios and records failures with reproducible details.
 4. The issue is closed only after the acceptance criteria, automated checks, and documentation are complete.
 
+Implementation branches use `feat/issue-N-short-name` or `fix/issue-N-short-name`. The dev-agent opens a pull request before the issue is closed. The test-agent verifies the branch or pull request, and the issue remains open until the pull request is reviewed and merged.
+
 ## Commands
 
 ```bash
