@@ -1,0 +1,39 @@
+name: Feature
+description: Propose a focused product or engineering slice
+title: "feat: "
+labels: ["type:feature", "status:triage", "agent:pm"]
+body:
+  - type: textarea
+    id: outcome
+    attributes:
+      label: User outcome
+      description: What useful result should a user or operator get?
+    validations:
+      required: true
+  - type: textarea
+    id: scope
+    attributes:
+      label: Scope and non-goals
+      description: Define what is included and explicitly excluded.
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Acceptance criteria
+      description: Use Given/When/Then scenarios where practical. Include accessibility and error states.
+    validations:
+      required: true
+  - type: textarea
+    id: risks
+    attributes:
+      label: Dependencies and risks
+  - type: checkboxes
+    id: safety
+    attributes:
+      label: Safety checks
+      options:
+        - label: This issue does not include secrets or personal data.
+          required: true
+        - label: The acceptance criteria can be tested without sending real email.
+          required: true
