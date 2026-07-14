@@ -1,18 +1,8 @@
 import { StrictMode } from "react";
 import { createRoot } from "react-dom/client";
 import "./styles.css";
-
-type Stage = "sent" | "followup" | "potential-customer" | "needs-attention" | "no-response";
-type FitSignal = "sky-garden" | "indoor-garden" | "office";
-
-type Prospect = {
-  id: string;
-  institution: string;
-  contact: string;
-  fitSignal: FitSignal;
-  stage: Stage;
-  nextAction: string;
-};
+import { getMockProspects } from "./data/mockProspects";
+import { type Stage } from "./domain/prospect";
 
 const stages: Array<{ id: Stage; label: string }> = [
   { id: "sent", label: "Sent" },
@@ -22,11 +12,7 @@ const stages: Array<{ id: Stage; label: string }> = [
   { id: "no-response", label: "No response" },
 ];
 
-const prospects: Prospect[] = [
-  { id: "uoft", institution: "University of Toronto", contact: "Sustainability team", fitSignal: "sky-garden", stage: "potential-customer", nextAction: "Review reply" },
-  { id: "northstar", institution: "Northstar Offices", contact: "Facilities lead", fitSignal: "indoor-garden", stage: "followup", nextAction: "Follow up in 6 days" },
-  { id: "civic", institution: "Civic Centre", contact: "Building operations", fitSignal: "office", stage: "sent", nextAction: "Monitor reply" },
-];
+const prospects = getMockProspects();
 
 function App() {
   return (
