@@ -15,3 +15,6 @@ SMTP, search, email-finder, and AI credentials must be supplied through environm
 ## 2026-07-14 — Review work through pull requests
 
 Each issue is implemented on its own branch and reviewed through an open pull request before merge. E2E verification happens on the implementation branch, and issue closure follows merge plus test-agent confirmation.
+# 2026-07-16 — Conifer frontend concept
+
+The existing Vite shell was repurposed as a frontend-only startup landing page based on the supplied Conifer design language. The implementation uses React and CSS only, retains the current dependency set, and includes responsive navigation, light/dark themes, and progressive model details.
